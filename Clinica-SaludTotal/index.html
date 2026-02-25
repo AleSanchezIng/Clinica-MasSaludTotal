@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica +SaludTotal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" type="image/png" href="media/favicon1.png">
+  <link rel="stylesheet" href="style.css?v=4.7">
+
+</head>
+
+
+<body>
+
+  <header class="header">
+    <h1>Clínica +SaludTotal</h1>
+
+    <div class="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="#">Inicio</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#">Turnos</a>
+      <a href="#contactos">Contacto</a>
+      <a href="app/Clinica+SaludTotal.apk" class="nav-download">Descargar App</a>
+    </nav>
+  </header>
+
+  <!-- <header>
+    <h1>Clínica +SaludTotal</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Especialidades</a>
+      <a href="#">Turnos</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header> -->
+
+  <section class="hero">
+    <div>
+      <h2>Atención médica profesional y cercana</h2>
+      <p>Gestioná tus turnos de manera rápida, simple y segura</p>
+
+      <div class="acciones">
+        <a href="php/index.html" class="btn-turno">Solicitar turno</a>
+        <a href="consulta/index.html" class="btn-consultar">Consultar turno</a>
+        <a href="cancelar/index.html" class="btn-cancelar">Cancelar turno</a>
+      </div>
+
+      <!-- <div class="acciones">
+        <button class="btn-turno">Solicitar turno</button>
+        <button class="btn-consultar">Consultar turno</button>
+        <button class="btn-cancelar">Cancelar turno</button>
+      </div> -->
+    </div>
+  </section>
+  
+<div class="container-fluid overflow-hidden"> 
+    <div class="p-4 shadow-sm rounded text-white my-4" style="background: linear-gradient(90deg, #003366 0%, #2e8b57 100%); border: none;">
+        <div class="row align-items-center text-center text-md-start">
+            <div class="col-md-2 text-center">
+                  <i class="fab fa-android fa-4x"></i>
+            </div>
+            <div class="col-md-7">
+                  <h4 class="mb-1">¡Llevanos en tu bolsillo!</h4>
+                  <p class="mb-0">Descargá nuestra App oficial para gestionar tus turnos más rápido.</p>
+            </div>
+            <div class="col-md-3 text-md-end mt-3 mt-md-0">
+                  <a href="app/Clinica+SaludTotal.apk" class="btn btn-light btn-lg fw-bold text-primary shadow-sm">
+                      DESCARGAR APK
+                  </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <section class="info">
+    <h3>Cuidamos tu salud</h3>
+    <p>
+      Somos una clínica orientada a brindar atención médica integral, con profesionales especializados y un sistema de
+      turnos pensado para facilitar tu experiencia.<br>
+      En +SaludTotal, no solo encontrarás una clínica, sino una comunidad de cuidado y apoyo que te
+      acompaña
+      en cada paso de tu viaje hacia una vida más saludable.<br><br>
+      <i><b>¡Únete a nosotros y descubre una nueva forma de cuidar de ti mismo!<br>
+          Tu salud es nuestra pasión, y juntos, haremos posible tu bienestar duradero.</b></i>
+    </p>
+  </section>
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+    integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+    integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+    crossorigin="anonymous"></script> -->
+
+
+  <section id="especialidades">
+    <div class="container my-5">
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              Medicos en General
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <strong>Especialidades:</strong> Clinicos, Cardiologias, Pediatrias, Psicologias, Oftalmologias,
+              Urologias, Traumatologias, Ginecologias.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              Estudios
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <strong>Estudios que realizamos:</strong> Resonancias - Radiologia Digital - Ecografias -
+              Analisis de Laboratorio en general.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              Cirugias
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <strong>Nuestro centro médico</strong> ofrece una amplia gama de cirugías realizadas por
+              especialistas altamente calificados y utilizando tecnología de vanguardia para asegurar la mejor
+              atención
+              posible. Entre las cirugías que realizamos se encuentran:
+              <i>Cirugía general - Cirugía laparoscópica - Cirugía ortopédica - Cirugía plástica y
+                reconstructiva -
+                Cirugía cardiovascular - Cirugía ginecológica.</i>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              Internaciones
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <strong>En +SaludTotal,</strong> ofrecemos servicios especializados en internaciones para
+              asegurar el cuidado integral de nuestros pacientes. Nuestro equipo médico altamente capacitado y
+              nuestras instalaciones de vanguardia están diseñadas para proporcionar atención médica de
+              calidad en un entorno cómodo y seguro. Desde procedimientos médicos programados hasta
+              emergencias, estamos comprometidos a brindar el más alto nivel de cuidado para su bienestar y
+              recuperación.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFive">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+              Guardia 24 hs.
+            </button>
+          </h2>
+          <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <strong>Nuestra clinica</strong> ofrece un servicio de guardia médica las 24 horas del día, los
+              7 días de la semana, para garantizar atención inmediata ante cualquier emergencia médica.
+              Contamos con un equipo altamente capacitado y tecnología de vanguardia para brindar cuidado
+              médico continuo y de calidad, asegurando la tranquilidad y el bienestar de nuestros pacientes en
+              todo momento.
+              <br>
+              <strong>Emergencias: 0800-222-4581</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactos">
+    <div class="contenedor container-fluid overflow-hidden" >
+      <h2>Ubicación Centro Medico</h2>
+      <div class="row">
+        <div class="col">
+          <figure class="icono">
+            <i class="fas fa-map-marker-alt"></i>
+          </figure>
+          <p>Laprida 101<br>Ciudad San Miguel de Tucumán</p>
+        </div>
+        <div class="col">
+          <figure class="icono">
+            <i class="fas fa-phone-alt"></i>
+          </figure>
+          <p>0810-222-1548<br>Atención las 24 hs.</p>
+        </div>
+      </div>
+      <div class="row1">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14241.19976327077!2d-65.22155731166852!3d-26.83041075505807!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94225c107ec3d0c3%3A0x2eeecaecf003c15b!2sLaprida%20101%2C%20T4000IFC%20San%20Miguel%20de%20Tucum%C3%A1n%2C%20Tucum%C3%A1n!5e0!3m2!1ses-419!2sar!4v1691424989774!5m2!1ses-419!2sar"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    © 2025 Clínica +SaludTotal · Todos los derechos reservados
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+
+  <script src="main.js"></script>
+
+<!-- ASISTENTE VIRTUAL -->
+<div id="asistente-container">
+    <div id="chat-window" class="chat-hidden">
+        <div class="chat-header">
+            <span>👩‍⚕️ Asistente +SaludTotal</span>
+            <button onclick="toggleChat()">×</button>
+        </div>
+        <div class="chat-body" id="chat-content">
+            <p><strong>Asistente:</strong> ¡Hola! Soy tu asistente virtual. ¿En qué puedo ayudarte hoy?</p>
+            <div class="chat-options">
+                <button onclick="botReply('turnos')">📅 Solicitar Turno</button>
+                <button onclick="botReply('obras')">💳 Obras Sociales</button>
+                <button onclick="botReply('ubicacion')">📍 Ubicación</button>
+                <button onclick="botReply('especialidades')">🩺 Especialidades</button>
+                <button onclick="botReply('emergencias')">🚨 Emergencias</button>
+            </div>
+        </div>
+    </div>
+    <button class="chat-toggle" onclick="toggleChat()">
+        <i class="fas fa-comment-dots"></i> ¿Necesitas ayuda?
+    </button>
+</div>
+
+
+<!-- Menú Accesibilidad -->
+<!--<div id="accessibility-menu" class="acc-closed">-->
+<!--    <button class="acc-toggle" onclick="toggleAccMenu()">♿</button>-->
+<!--    <div class="acc-content">-->
+<!--        <h5>Accesibilidad</h5>-->
+<!--        <button onclick="changeFontSize(1.2)">Aumentar Texto</button>-->
+<!--        <button onclick="changeFontSize(1)">Texto Normal</button>-->
+<!--        <button onclick="toggleContrast()">Alto Contraste</button>-->
+<!--        <button onclick="resetAcc()">Restablecer</button>-->
+<!--    </div>-->
+<!--</div>-->
+
+<div id="accessibility-menu">
+    <button class="acc-toggle" onclick="toggleAccMenu()">♿</button>
+    <div class="acc-content">
+        <h5>Accesibilidad</h5>
+        <button onclick="toggleLargeCursor()">Cursor Grande</button>
+        <button onclick="changeFontSize(1.2)">Aumentar Texto</button>
+        <button onclick="changeFontSize(1)">Texto Normal</button>
+        <button onclick="toggleDarkMode()">Modo Oscuro</button>
+        <button onclick="toggleContrast()">Alto Contraste</button>
+        <button onclick="readContent()">Escuchar Página</button>
+        <button onclick="stopReading()" style="color: #dc3545;">Detener Voz</button>
+        <button onclick="resetAcc()" style="background: #eee; color: #333; border-color: #ccc;">Restablecer</button>
+    </div>
+</div>
+
+
+
+
+<!--<div id="accessibility-menu" class="acc-closed">-->
+<!--    <button class="acc-toggle" onclick="toggleAccMenu()">♿</button>-->
+<!--    <div class="acc-content">-->
+<!--        <h5>Accesibilidad</h5>-->
+<!--        <button onclick="changeFontSize(1.2)">Aumentar Texto</button>-->
+<!--        <button onclick="changeFontSize(1)">Texto Normal</button>-->
+<!--        <button onclick="toggleContrast()">Alto Contraste</button>-->
+<!--        <button onclick="toggleLinks()">Subrayar Enlaces</button>-->
+<!--        <button onclick="toggleReadingGuide()">Guía de Lectura</button>-->
+<!--        <button onclick="resetAcc()" style="background: #eee; color: #333; border-color: #ccc;">Restablecer</button>-->
+<!--    </div>-->
+<!--</div>-->
+
+<!--<div id="reading-guide"></div>-->
+
+<script>
+    
+    /* ASISTENTE VIRTUAL */
+    function toggleChat() {
+    const chat = document.getElementById('chat-window');
+    chat.style.display = (chat.style.display === 'block') ? 'none' : 'block';
+    }
+
+    function botReply(option) {
+    const content = document.getElementById('chat-content');
+    let response = "";
+    
+    
+
+    switch(option) {
+        case 'turnos':
+            response = "Para sacar un turno, puedes hacer clic en el botón verde <b>'Solicitar Turno'</b> en la pantalla principal o usar nuestra App.";
+            break;
+        case 'obras':
+            response = "Trabajamos con las principales obras sociales: <b>OSDE, Galeno, PAMI, Subsidio de Salud y Swiss Medical</b>. <br><br> " +
+                       "📌 <b>Órdenes:</b> Se permiten hasta <b>2 órdenes</b> por atención. Recordá presentar tu carnet y DNI original.";
+            break;
+        case 'ubicacion':
+            response = "Estamos ubicados en <b>Laprida 101</b>, San Miguel de Tucumán. ¡Te esperamos!";
+            break;
+        case 'especialidades':
+            response = "Contamos con Clínica, Cardiología, Pediatría y más. Revisa la sección de <b>Especialidades</b> para ver la lista completa.";
+            break;
+        case 'emergencias':
+            response = "🚨 Para emergencias médicas, llama inmediatamente al <b>0800-222-4581</b> (Atención 24hs).";
+            break;
+    }
+    
+    
+    // Agregar el mensaje del bot al chat
+    content.innerHTML += `<p style="margin-top:10px; border-top:1px solid #eee; padding-top:10px;"><strong>Asistente:</strong> ${response}</p>`;
+    
+    // OPCIONAL: Hacer que el bot hable (usa tu función de accesibilidad)
+    const utterance = new SpeechSynthesisUtterance(response.replace(/<[^>]*>/g, '')); // Limpia el HTML para leer solo texto
+    utterance.lang = 'es-AR';
+    window.speechSynthesis.speak(utterance);
+
+    
+    // Auto-scroll al final
+    content.scrollTop = content.scrollHeight;
+    }
+    
+    
+// MENÚ DE ACCESIBILIDAD
+
+
+//     function toggleAccMenu() {
+//     document.getElementById('accessibility-menu').classList.toggle('acc-open');
+// }
+
+// function changeFontSize(size) {
+//     document.body.style.zoom = size;
+// }
+
+// function toggleContrast() {
+//     document.body.classList.toggle('high-contrast');
+// }
+
+// function resetAcc() {
+//     document.body.style.zoom = 1;
+//     document.body.classList.remove('high-contrast');}
+
+    let synth = window.speechSynthesis;
+
+    function toggleAccMenu() {
+        // Buscamos el contenedor y le agregamos/quitamos la clase 'acc-open'
+        document.getElementById('accessibility-menu').classList.toggle('acc-open');
+    }
+
+    function changeFontSize(size) {
+        document.body.style.zoom = size;
+    }
+
+    function toggleContrast() {
+        document.body.classList.toggle('high-contrast');
+    }
+
+    // --- FUNCIÓN LEER EN VOZ ALTA ---
+    // function readContent() {
+    //     if (synth.speaking) { synth.cancel(); } // Si ya está hablando, reinicia
+
+    //     // Selecciona los textos importantes de tu clínica
+    //     const elements = document.querySelectorAll('h1, h2, h3, p, .accordion-button');
+    //     let textToRead = "";
+        
+    //     elements.forEach(el => {
+    //         if (el.offsetParent !== null) { // Solo lee si el elemento es visible
+    //             textToRead += el.innerText + ". ";
+    //         }
+    //     });
+
+    //     const utterance = new SpeechSynthesisUtterance(textToRead);
+    //     utterance.lang = 'es-AR'; // Español de Argentina
+    //     utterance.rate = 0.9;
+    //     synth.speak(utterance);
+    // }
+
+    function readContent() {
+    if (synth.speaking) { synth.cancel(); }
+
+    // 1. Seleccionamos títulos y párrafos generales
+    // 2. Seleccionamos específicamente el texto de los botones del acordeón
+    // 3. Seleccionamos el texto dentro de los cuerpos de los acordeones (.accordion-body)
+    const elements = document.querySelectorAll('h1, h2, h3, p, .accordion-button, .accordion-body');
+    let textToRead = "";
+    
+    elements.forEach(el => {
+        // En el caso de los acordeones, queremos que lea aunque estén ocultos (display: none)
+        // por eso quitamos la validación estricta de "offsetParent" para los elementos del acordeón
+        if (el.classList.contains('accordion-body') || el.classList.contains('accordion-button') || el.offsetParent !== null) {
+            textToRead += el.innerText + ". ";
+        }
+    });
+
+    const utterance = new SpeechSynthesisUtterance(textToRead);
+    utterance.lang = 'es-AR'; 
+    utterance.rate = 0.9;
+    
+    // Opcional: Esto ayuda a que la voz suene más natural entre secciones
+    utterance.pitch = 1; 
+    
+    synth.speak(utterance);
+    }
+
+
+    function stopReading() {
+        synth.cancel();
+    }
+
+    function resetAcc() {
+        document.body.style.zoom = 1;
+        document.body.classList.remove('high-contrast');
+        stopReading();
+        document.getElementById('accessibility-menu').classList.remove('acc-open');
+        // document.body.classList.toggle('dark-mode');
+        // document.body.classList.remove('large-cursor');
+        
+        
+        // CORRECCIÓN AQUÍ: Usamos remove, no toggle
+        document.body.classList.remove('dark-mode'); 
+        document.body.classList.remove('large-cursor');
+    }
+    
+    function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    }
+    
+    function toggleLargeCursor() {
+    document.body.classList.toggle('large-cursor');
+    }
+
+// let guideActive = false;
+// const guide = document.getElementById('reading-guide');
+
+// function toggleAccMenu() {
+//     document.getElementById('accessibility-menu').classList.toggle('acc-open');
+// }
+
+// function changeFontSize(size) {
+//     document.body.style.zoom = size;
+// }
+
+// function toggleContrast() {
+//     document.body.classList.toggle('high-contrast');
+// }
+
+// // Nueva función para subrayar enlaces
+// function toggleLinks() {
+//     document.body.classList.toggle('underline-links');
+// }
+
+// // Nueva función para la guía de lectura
+// function toggleReadingGuide() {
+//     guideActive = !guideActive;
+//     guide.style.display = guideActive ? 'block' : 'none';
+// }
+
+// // Evento para que la guía siga al puntero
+// document.addEventListener('mousemove', (e) => {
+//     if (guideActive) {
+//         guide.style.top = (e.clientY - 6) + 'px';
+//     }
+// });
+
+// function resetAcc() {
+//     document.body.style.zoom = 1;
+//     document.body.classList.remove('high-contrast');
+//     document.body.classList.remove('underline-links');
+//     guideActive = false;
+//     guide.style.display = 'none';
+// }
+
+
+    
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,9 @@
+Array
+(
+    [nombre] => Adrian Alejandro Sanchez 
+    [dni] => 39356432
+    [especialidad] => Clínica médica
+    [fecha] => 2026-02-05
+    [hora] => 09:20
+    [profesional_id] => 2
+)

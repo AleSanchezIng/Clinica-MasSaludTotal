@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente Sol | +SaludTotal</title>
+    <style>
+        :root {
+            --verde-principal: #2bb673;
+            --verde-oscuro: #1d8e57;
+            --blanco: #ffffff;
+            --gris-claro: #f8f9fa;
+            --gris-texto: #444;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: #eef2f3;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Contenedor del Chat */
+        #chat-container {
+            width: 100%;
+            max-width: 450px;
+            height: 600px;
+            background: var(--blanco);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        /* Cabecera */
+        header {
+            background: var(--verde-principal);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h2 { margin: 0; font-size: 1.2rem; }
+        header p { margin: 5px 0 0; font-size: 0.8rem; opacity: 0.9; }
+
+        /* Área de Mensajes */
+        #chat-box {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: var(--gris-claro);
+        }
+
+        .mensaje {
+            max-width: 80%;
+            padding: 12px 16px;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        .bot {
+            background: white;
+            color: var(--gris-texto);
+            align-self: flex-start;
+            border-bottom-left-radius: 2px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .user {
+            background: var(--verde-principal);
+            color: white;
+            align-self: flex-end;
+            border-bottom-right-radius: 2px;
+        }
+
+        /* Área de Input */
+        .input-area {
+            padding: 20px;
+            background: white;
+            display: flex;
+            gap: 10px;
+            border-top: 1px solid #eee;
+        }
+
+        input {
+            flex: 1;
+            border: 2px solid #eee;
+            padding: 12px;
+            border-radius: 10px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus { border-color: var(--verde-principal); }
+
+        button {
+            background: var(--verde-principal);
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover { background: var(--verde-oscuro); }
+
+        /* Animación de carga */
+        .escribiendo { font-style: italic; font-size: 0.8rem; color: #888; }
+    </style>
+</head>
+<body>
+
+<div id="chat-container">
+    <header>
+        <h2>Asistente Sol</h2>
+        <p>Clínica +SaludTotal | En línea</p>
+    </header>
+
+    <div id="chat-box">
+        <div class="mensaje bot">¡Hola! Soy Sol. ¿En qué puedo ayudarte hoy con respecto a la clínica?</div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Escribe tu mensaje..." autocomplete="off">
+        <button onclick="enviar()">Enviar</button>
+    </div>
+</div>
+
+<script>
+    const box = document.getElementById('chat-box');
+    const input = document.getElementById('userInput');
+
+    async function enviar() {
+        const texto = input.value.trim();
+        if (!texto) return;
+
+        // Mostrar mensaje del usuario
+        box.innerHTML += `<div class="mensaje user">${texto}</div>`;
+        input.value = '';
+        box.scrollTop = box.scrollHeight;
+
+        // Mensaje temporal de carga
+        const tempId = "loading-" + Date.now();
+        box.innerHTML += `<div class="mensaje bot" id="${tempId}"><span class="escribiendo">Sol está pensando...</span></div>`;
+        box.scrollTop = box.scrollHeight;
+
+        try {
+            // CAMBIO CLAVE: Usamos '/chat' para que Hostinger sepa que es en el mismo dominio
+            const response = await fetch('/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ mensaje: texto })
+            });
+
+            const data = await response.json();
+            document.getElementById(tempId).innerHTML = data.respuesta;
+        } catch (error) {
+            document.getElementById(tempId).innerHTML = "Lo siento, Sol está fuera de línea en este momento.";
+            console.error("Error:", error);
+        }
+        box.scrollTop = box.scrollHeight;
+    }
+
+    input.addEventListener('keypress', (e) => { if (e.key === 'Enter') enviar(); });
+</script>
+
+</body>
+</html>
